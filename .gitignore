@@ -1,0 +1,10 @@
+node_modules/
+.env
+.vercel/
+.DS_Store
+Thumbs.db
+
+# Uncomment line below if hosting videos via YouTube/Drive instead of uploading large MP4s:
+# assets/videos/*.mp4
+
+.vercel
